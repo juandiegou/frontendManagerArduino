@@ -7,7 +7,7 @@
     "@fortawesome/fontawesome-svg-core": "^1.2.30",
     "@fortawesome/free-solid-svg-icons": "^5.14.0",
     "@fortawesome/react-fontawesome": "^0.1.11",
-    "@tinymce/tinymce-react": "^3.13.1",
+    "@tinymce/tinymce-react": "^6.3.0",
     "apexcharts": "^3.19.3",
     "axios": "^0.21.1",
     "bootstrap": "^4.3.1",
@@ -45,7 +45,7 @@
     "read-excel-file": "^5.2.2",
     "redux": "^4.0.1",
     "redux-thunk": "^2.3.0",
-    "tinymce": "^6.0.0",
+    "tinymce": "^8.6.0",
     "xlsx": "^0.16.6",
     "yup": "^0.29.1"
   },
